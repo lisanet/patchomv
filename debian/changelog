@@ -1,3 +1,10 @@
+patchomv (1.5.3-1) unstable; urgency=low
+
+  * update group.inc.diff to get rid of Hunk... message
+  * update fruit.so
+
+ -- Simone Karin Lehmann <skl@lisanet.de>  Fri, 11 Dec 2026 17:05:07 +0100
+
 patchomv (1.5.2-1) unstable; urgency=low
 
   * remove obsolete posix_rename
